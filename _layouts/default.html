@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>{{ page.title }} - {{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+    <!-- SEO tags -->
+    {% seo %}
+</head>
+<body>
+<header>
+    <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+    <nav>
+        <a href="{{ '/' | relative_url }}">Главная</a> |
+        <a href="{{ '/about.html' | relative_url }}">Обо мне</a> |
+        <a href="{{ '/posts/' | relative_url }}">Посты</a>
+    </nav>
+</header>
+
+<main>
+    {{ content }}
+</main>
+
+<footer>
+    <p>© 2025 Антон Горшков</p>
+</footer>
+</body>
+</html>
